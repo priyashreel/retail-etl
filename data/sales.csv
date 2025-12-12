@@ -1,0 +1,6 @@
+order_id,product,quantity,price,order_date
+1,shirt,2,500,2024-01-01
+2,pant,1,800,2024-01-01
+3,shoe,1,1200,2024-01-02
+4,shirt,3,500,2024-01-02
+5,bag,1,900,2024-01-03
